@@ -220,6 +220,11 @@ Programmatic SEO (pSEO) is the practice of creating large numbers of SEO-optimiz
 - **Best Use:** Higher quality content, data analysis
 - **Pricing:** Free tier, Pro at $20/month
 
+**⭐⭐ [Toprank](https://github.com/nowork-studio/toprank)**
+> Open-source Claude Code plugin and skill set for SEO, Google Ads, content writing, and CMS optimization workflows
+- **Best Use:** AI-assisted SEO execution, content production, and on-site optimization workflows
+- **Pricing:** Free and open source
+
 **⭐⭐ [Placid](https://placid.app)**
 > Automated image generation for programmatic pages
 - **Best Use:** Creating unique images from Airtable data
